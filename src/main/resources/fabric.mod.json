@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fencecounter",
+  "version": "0.1.0+26.3",
+  "name": "Fence Counter",
+  "description": "Displays live animal counts on the player-facing side of each nearby fence enclosure.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["local.fencecounter.FenceCounter"],
+    "modmenu": ["local.fencecounter.FenceMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.170.0",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "cloth-config": ">=26.3.172"
+  },
+  "suggests": { "modmenu": ">=21.0.3" }
+}
